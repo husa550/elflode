@@ -1,0 +1,8 @@
+# Data som skriptet skapar - ska inte in i git
+elflode-data.json
+elflode-data.json.tmp
+# Token far aldrig hamna i repot
+entsoe-token
+*.token
+.env
+__pycache__/

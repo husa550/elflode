@@ -1,0 +1,9 @@
+[Unit]
+Description=Hamta eldata fran ENTSO-E till elflode-data.json
+After=network-online.target
+
+[Service]
+Type=oneshot
+# Andra sokvagen om du lagt elflode nagon annanstans an ~/elflode
+ExecStart=/usr/bin/python3 %h/elflode/elflode-fetch.py
+TimeoutStartSec=300

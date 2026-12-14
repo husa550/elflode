@@ -1,0 +1,10 @@
+[Unit]
+Description=Kor elflode-fetch var 15:e minut
+
+[Timer]
+OnBootSec=2min
+OnCalendar=*:02/15
+Persistent=true
+
+[Install]
+WantedBy=timers.target
